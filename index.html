@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mors Dag Wordle</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Mors dag Wordle</h1>
+      <p class="subtitle">Gissa ordet för att fira mors dag.</p>
+
+      <section id="board" class="board" aria-label="Spelplan"></section>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+
+      <section id="keyboard" class="keyboard" aria-label="Tangentbord"></section>
+
+      <dialog id="end-dialog" class="end-dialog">
+        <h2 id="end-dialog-title">Grattis!</h2>
+        <p id="end-dialog-text">Glad mors dag, jag älskar dig.</p>
+        <div class="end-dialog-actions">
+          <button id="close-dialog" class="dialog-btn primary" type="button">Stäng</button>
+        </div>
+      </dialog>
+    </main>
+
+    <script type="module" src="src/game.js"></script>
+  </body>
+</html>
+
